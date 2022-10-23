@@ -20,6 +20,6 @@
 ![image](https://user-images.githubusercontent.com/13928346/197389144-11af6963-632e-4f6b-940b-f71f657f5e45.png)
 
 
-###Checkout
+### Checkout
 ![image](https://user-images.githubusercontent.com/13928346/197389155-87824286-e73f-4e2e-86da-0590626f13b5.png)
 
